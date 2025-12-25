@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102C57" />
+    <title>Mohd Affan | Front-End Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                purple: '#689B8A',
+                yellow: '#F9CB99',
+                dark: '#102C57',
+                card: '#1a3a4f',
+                cream: '#F0F4F8'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      :root {
+        --bg-primary: #102C57;
+        --bg-card: #1a3a4f;
+        --text-primary: #F0F4F8;
+        --accent-primary: #689B8A;
+        --accent-secondary: #F9CB99;
+      }
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        transition: opacity 0.5s ease-in-out;
+      }
+      
+      /* REFINED & INTENSIFIED GLOBAL GLOW */
+      .glow-container {
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        border: 1px solid rgba(104, 155, 138, 0.1);
+      }
+      
+      .glow-container:hover {
+        border-color: #F9CB99 !important;
+        box-shadow: 
+          0 0 50px 8px rgba(249, 203, 153, 0.35),
+          inset 0 0 20px rgba(249, 203, 153, 0.15);
+        transform: translateY(-6px) scale(1.01);
+      }
+      
+      .glow-halo {
+        filter: drop-shadow(0 0 15px rgba(249, 203, 153, 0.6));
+      }
+      
+      .glow-dot {
+        width: 6px;
+        height: 6px;
+        background-color: var(--accent-secondary);
+        border-radius: 50%;
+        position: absolute;
+        box-shadow: 0 0 10px var(--accent-secondary);
+        z-index: 0;
+        pointer-events: none;
+      }
+      
+      .pulse-animation {
+        animation: dotPulse 8s infinite ease-in-out;
+      }
+
+      @keyframes dotPulse {
+        0%, 100% { transform: scale(0.8); opacity: 0.1; }
+        50% { transform: scale(1.3); opacity: 0.6; box-shadow: 0 0 15px var(--accent-secondary); }
+      }
+
+      ::-webkit-scrollbar { width: 10px; }
+      ::-webkit-scrollbar-track { background: var(--bg-primary); }
+      ::-webkit-scrollbar-thumb { background: var(--accent-primary); border-radius: 5px; border: 2px solid var(--bg-primary); }
+      ::-webkit-scrollbar-thumb:hover { background: var(--accent-secondary); }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
